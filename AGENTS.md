@@ -1,6 +1,6 @@
 # Agent instructions
 
-**Project:** {{PROJECT_NAME}} — {{PROJECT_PURPOSE}}
+**Project:** R2 test — Throwaway project to test the R2 bucket opt-in
 
 This file is the single source of truth for how agents work in this repository. Other agent entry points only link here.
 
